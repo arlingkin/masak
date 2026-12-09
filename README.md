@@ -1,2 +1,3 @@
 # masak
-Panduan memasak 
+Panduan memasak
+> [harian](harian.md)
