@@ -114,5 +114,3 @@ Cuci teri 50 g, rendam 5 menit, tiriskan, goreng garing. Opsional tumis dengan b
 - Masakan berkuah jangan disimpan lebih dari ±1 hari di suhu ruang.
 
 ---
-
-Mau saya buatkan **jadwal belanja per minggu** (minggu 1-4 beserta perkiraan harga)?
